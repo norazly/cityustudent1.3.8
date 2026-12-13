@@ -1,0 +1,322 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 71;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		000000000000000000000101 /* Source/CityUStudentMonitorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000006 /* Source/CityUStudentMonitorApp.swift */; };
+		000000000000000000000102 /* Source/Models/Student.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000008 /* Source/Models/Student.swift */; };
+		000000000000000000000103 /* Source/ViewModels/StudentStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000010 /* Source/ViewModels/StudentStore.swift */; };
+		000000000000000000000104 /* Source/Views/ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000012 /* Source/Views/ContentView.swift */; };
+		000000000000000000000105 /* Source/Views/DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000013 /* Source/Views/DashboardView.swift */; };
+		000000000000000000000106 /* Source/Views/StudentListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000014 /* Source/Views/StudentListView.swift */; };
+		000000000000000000000107 /* Source/Views/StudentDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000015 /* Source/Views/StudentDetailView.swift */; };
+		000000000000000000000108 /* Source/Views/AnalyticsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000016 /* Source/Views/AnalyticsView.swift */; };
+		000000000000000000000140 /* Source/Models/ExcelRoster.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000141 /* Source/Models/ExcelRoster.swift */; };
+		000000000000000000000109 /* Source/Views/Components/StudentRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000018 /* Source/Views/Components/StudentRow.swift */; };
+		000000000000000000000110 /* Source/Views/Components/FilterSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000019 /* Source/Views/Components/FilterSheet.swift */; };
+		000000000000000000000111 /* Source/Resources/students.json in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000021 /* Source/Resources/students.json */; };
+		000000000000000000000112 /* Source/Resources/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 000000000000000000000022 /* Source/Resources/Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		000000000000000000000005 /* CityUStudentMonitor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CityUStudentMonitor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		000000000000000000000006 /* Source/CityUStudentMonitorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/CityUStudentMonitorApp.swift; sourceTree = "<group>"; };
+		000000000000000000000008 /* Source/Models/Student.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/Models/Student.swift; sourceTree = "<group>"; };
+		000000000000000000000010 /* Source/ViewModels/StudentStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/ViewModels/StudentStore.swift; sourceTree = "<group>"; };
+		000000000000000000000012 /* Source/Views/ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/Views/ContentView.swift; sourceTree = "<group>"; };
+		000000000000000000000013 /* Source/Views/DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/Views/DashboardView.swift; sourceTree = "<group>"; };
+		000000000000000000000014 /* Source/Views/StudentListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/Views/StudentListView.swift; sourceTree = "<group>"; };
+		000000000000000000000015 /* Source/Views/StudentDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/Views/StudentDetailView.swift; sourceTree = "<group>"; };
+		000000000000000000000016 /* Source/Views/AnalyticsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/Views/AnalyticsView.swift; sourceTree = "<group>"; };
+		000000000000000000000141 /* Source/Models/ExcelRoster.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/Models/ExcelRoster.swift; sourceTree = "<group>"; };
+		000000000000000000000018 /* Source/Views/Components/StudentRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/Views/Components/StudentRow.swift; sourceTree = "<group>"; };
+		000000000000000000000019 /* Source/Views/Components/FilterSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Source/Views/Components/FilterSheet.swift; sourceTree = "<group>"; };
+		000000000000000000000021 /* Source/Resources/students.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Source/Resources/students.json; sourceTree = "<group>"; };
+		000000000000000000000022 /* Source/Resources/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Source/Resources/Assets.xcassets; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		000000000000000000000203 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		000000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000007 /* Models */,
+				000000000000000000000009 /* ViewModels */,
+				000000000000000000000011 /* Views */,
+				000000000000000000000020 /* Resources */,
+				000000000000000000000003 /* Products */,
+				AC21A70C3071F3FD00B6B30A /* Recovered References */,
+			);
+			sourceTree = "<group>";
+		};
+		000000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000005 /* CityUStudentMonitor.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		000000000000000000000007 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000008 /* Source/Models/Student.swift */,
+			);
+			name = Models;
+			sourceTree = "<group>";
+		};
+		000000000000000000000009 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000010 /* Source/ViewModels/StudentStore.swift */,
+			);
+			name = ViewModels;
+			sourceTree = "<group>";
+		};
+		000000000000000000000011 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000012 /* Source/Views/ContentView.swift */,
+				000000000000000000000013 /* Source/Views/DashboardView.swift */,
+				000000000000000000000014 /* Source/Views/StudentListView.swift */,
+				000000000000000000000015 /* Source/Views/StudentDetailView.swift */,
+				000000000000000000000016 /* Source/Views/AnalyticsView.swift */,
+				000000000000000000000141 /* Source/Models/ExcelRoster.swift */,
+				000000000000000000000017 /* Components */,
+			);
+			name = Views;
+			sourceTree = "<group>";
+		};
+		000000000000000000000017 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000018 /* Source/Views/Components/StudentRow.swift */,
+				000000000000000000000019 /* Source/Views/Components/FilterSheet.swift */,
+			);
+			name = Components;
+			sourceTree = "<group>";
+		};
+		000000000000000000000020 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000021 /* Source/Resources/students.json */,
+				000000000000000000000022 /* Source/Resources/Assets.xcassets */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		AC21A70C3071F3FD00B6B30A /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				000000000000000000000006 /* Source/CityUStudentMonitorApp.swift */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		000000000000000000000004 /* CityUStudentMonitor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 000000000000000000000304 /* Build configuration list for PBXNativeTarget "CityUStudentMonitor" */;
+			buildPhases = (
+				000000000000000000000203 /* Frameworks */,
+				000000000000000000000201 /* Sources */,
+				000000000000000000000202 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CityUStudentMonitor;
+			productName = CityUStudentMonitor;
+			productReference = 000000000000000000000005 /* CityUStudentMonitor.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		000000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					000000000000000000000004 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+				};
+			};
+			buildConfigurationList = 000000000000000000000301 /* Build configuration list for PBXProject "CityUStudentMonitor" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 000000000000000000000002;
+			productRefGroup = 000000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				000000000000000000000004 /* CityUStudentMonitor */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		000000000000000000000202 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000111 /* Source/Resources/students.json in Resources */,
+				000000000000000000000112 /* Source/Resources/Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		000000000000000000000201 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				000000000000000000000101 /* Source/CityUStudentMonitorApp.swift in Sources */,
+				000000000000000000000102 /* Source/Models/Student.swift in Sources */,
+				000000000000000000000103 /* Source/ViewModels/StudentStore.swift in Sources */,
+				000000000000000000000104 /* Source/Views/ContentView.swift in Sources */,
+				000000000000000000000105 /* Source/Views/DashboardView.swift in Sources */,
+				000000000000000000000106 /* Source/Views/StudentListView.swift in Sources */,
+				000000000000000000000107 /* Source/Views/StudentDetailView.swift in Sources */,
+				000000000000000000000108 /* Source/Views/AnalyticsView.swift in Sources */,
+				000000000000000000000140 /* Source/Models/ExcelRoster.swift in Sources */,
+				000000000000000000000109 /* Source/Views/Components/StudentRow.swift in Sources */,
+				000000000000000000000110 /* Source/Views/Components/FilterSheet.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		000000000000000000000302 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		000000000000000000000303 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		000000000000000000000305 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CURRENT_PROJECT_VERSION = 2026121102;
+				MARKETING_VERSION = 1.3.8;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QF29VU2PLZ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "CityU Student Monitor";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDarkContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cityu.studentmonitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		000000000000000000000306 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CURRENT_PROJECT_VERSION = 2026121102;
+				MARKETING_VERSION = 1.3.8;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QF29VU2PLZ;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "CityU Student Monitor";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.education";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleDarkContent;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.cityu.studentmonitor;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		000000000000000000000301 /* Build configuration list for PBXProject "CityUStudentMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000302 /* Debug */,
+				000000000000000000000303 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		000000000000000000000304 /* Build configuration list for PBXNativeTarget "CityUStudentMonitor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				000000000000000000000305 /* Debug */,
+				000000000000000000000306 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 000000000000000000000001 /* Project object */;
+}
